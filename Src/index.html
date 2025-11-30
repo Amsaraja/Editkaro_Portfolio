@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editkaro.in | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="navbar-logo">
+        <h1>Editkaro.in</h1>
+      </div>
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h2>Welcome to Editkaro.in</h2>
+      <p>Social Media Marketing & Video Editing Agency. Transforming brands with creative video content and marketing strategies.</p>
+      <div class="hero-btns">
+        <a href="#portfolio"><button>View Portfolio</button></a>
+        <a href="#contact"><button>Contact Us</button></a>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2 class="gallery-heading">Our Work</h2>
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="short">Short‑Form</button>
+        <button class="filter-btn" data-filter="long">Long‑Form</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+        <button class="filter-btn" data-filter="football">Football</button>
+        <button class="filter-btn" data-filter="ecommerce">E‑Commerce</button>
+        <button class="filter-btn" data-filter="documentary">Documentary</button>
+        <button class="filter-btn" data-filter="grading">Color Grading</button>
+        <button class="filter-btn" data-filter="anime">Anime</button>
+        <button class="filter-btn" data-filter="ads">Ads</button>
+      </div>
+      <div class="gallery-list">
+        <div class="video-card short">
+          <video src="https://www.w3schools.com/html/mov_bbb.mp4" muted loop></video>
+          <h3>Short Form Videos</h3>
+         
+        </div>
+        <div class="video-card long">
+          <video src="https://www.w3schools.com/html/movie.mp4" muted loop></video>
+          <h3>Long Form Videos</h3>
+        </div>
+        <div class="video-card gaming">
+          <video src="https://www.w3schools.com/html/mov_bbb.mp4" muted loop></video>
+          <h3>Gaming Videos</h3>
+        </div>
+        <div class="video-card football">
+          <video src="https://www.w3schools.com/html/movie.mp4" muted loop></video>
+          <h3>Football Edits</h3>
+        </div>
+        <div class="video-card ecommerce">
+          <video src="https://www.w3schools.com/html/mov_bbb.mp4" muted loop></video>
+          <h3>E-Commerce Ads</h3>
+        </div>
+        <div class="video-card documentary">
+          <video src="https://www.w3schools.com/html/movie.mp4" muted loop></video>
+          <h3>Documentary Style</h3>
+        </div>
+        <div class="video-card grading">
+          <video src="https://www.w3schools.com/html/mov_bbb.mp4" muted loop></video>
+          <h3>Color Grading</h3>
+        </div>
+        <div class="video-card anime">
+          <video src="https://www.w3schools.com/html/movie.mp4" muted loop></video>
+          <h3>Anime Videos</h3>
+        </div>
+        <div class="video-card ads">
+          <video src="https://www.w3schools.com/html/mov_bbb.mp4" muted loop></video>
+          <h3>Ad Videos</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="service-list">
+        <div><h3>Video Editing</h3><p>Engaging cuts, transitions, effects & motion graphics.</p></div>
+        <div><h3>Color Grading</h3><p>Enhance visuals with cinematic mood.</p></div>
+        <div><h3>Audio Enhancement</h3><p>Noise reduction, mixing & sound design.</p></div>
+        <div><h3>Motion Graphics</h3><p>Eye-catching animated visuals to elevate content.</p></div>
+        <div><h3>Content Strategy</h3><p>Planning that drives engagement & results.</p></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <div class="about-content">
+        <p>Editkaro.in is a creative agency specializing in social media marketing and professional video editing. Our team brings years of experience, a passion for storytelling, and a commitment to helping brands grow through engaging content.</p>
+        <ul>
+          <li>150+ Happy Clients</li>
+          <li>700+ Projects Completed</li>
+          <li>4+ Years Experience</li>
+          <li>9 Video Categories</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <section class="contact-info">
+      <h2>Contact Us</h2>
+      <p>📧 Email Us : info@editkaroteam.in</p>
+      <p>📞 Call Us  : +91 98XX45XX76</p>
+      <p>📍  Visit Us : Delhi, India</p>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <video id="lightbox-video" controls autoplay></video>
+  </div>
+
+  <footer>
+    <p>© 2025 Editkaro.in | Designed by Editkaro.in 🚀</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
